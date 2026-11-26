@@ -1,17 +1,33 @@
 [
   {
-    "_uid": "https://global.toyota/jp/newsroom/toyota/44987379.html",
+    "_uid": "https://global.toyota/jp/newsroom/lexus/45018508.html",
     "_source_maker": "toyota",
-    "maker": "toyota",
-    "name": "新型カムリを発売",
+    "maker": "lexus",
+    "name": "LEXUS、「NX」の新型モデルを発売\n-新時代を切り開くUrban Sport Gearの電動化時代を見据えた新たな挑戦-",
     "cat": "未分類",
-    "date": "2026-11-25",
+    "date": "2026-11-26",
     "type": "新型",
-    "summary": "新型カムリを発売（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "summary": "LEXUS、「NX」の新型モデルを発売\n-新時代を切り開くUrban Sport Gearの電動化時代を見据えた新たな挑戦-（自動検知・簡易概要。詳細は公式発表をご確認ください）",
     "specs": {
       "情報源": "自動検知（詳細未確認）"
     },
-    "source": "https://global.toyota/jp/newsroom/toyota/44987379.html",
+    "source": "https://global.toyota/jp/newsroom/lexus/45018508.html",
+    "market": "国内",
+    "auto": true
+  },
+  {
+    "_uid": "https://global.honda/jp/news/2026/4261126-integra.html?from=RSS",
+    "_source_maker": "honda",
+    "maker": "honda",
+    "name": "「Acura INTEGRA Type S」を2026年12月に発売～米国製乗用車に関する認定制度を活用し、日本のお客様への選択肢を拡大～",
+    "cat": "未分類",
+    "date": "2026-11-26",
+    "type": "発売",
+    "summary": "「Acura INTEGRA Type S」を2026年12月に発売～米国製乗用車に関する認定制度を活用し、日本のお客様への選択肢を拡大～（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://global.honda/jp/news/2026/4261126-integra.html?from=RSS",
     "market": "国内",
     "auto": true
   }
