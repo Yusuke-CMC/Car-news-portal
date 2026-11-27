@@ -2121,5 +2121,20 @@
     "source": "https://global.honda/jp/news/2026/4261126-integra.html?from=RSS",
     "market": "国内",
     "auto": true
+  },
+  {
+    "id": 148,
+    "maker": "nissan",
+    "name": "東風日産、中国で新型PHEV SUV「NX7」を発売",
+    "cat": "未分類",
+    "date": "2026-11-27",
+    "type": "新型",
+    "summary": "東風日産、中国で新型PHEV SUV「NX7」を発売（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://global.nissannews.com/ja-JP/releases/261127-00-j",
+    "market": "国内",
+    "auto": true
   }
 ]
