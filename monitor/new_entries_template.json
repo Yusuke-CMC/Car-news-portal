@@ -1,81 +1,33 @@
 [
   {
-    "_uid": "https://global.toyota/jp/newsroom/toyota/45007445.html",
-    "_source_maker": "toyota",
-    "maker": "toyota",
-    "name": "ランドクルーザー“FJ”を一部改良し、丸目ヘッドランプとアドベンチャーバンパーセットを外装オプションとして新規設定",
-    "cat": "未分類",
-    "date": "2026-12-01",
-    "type": "一部改良",
-    "summary": "ランドクルーザー“FJ”を一部改良し、丸目ヘッドランプとアドベンチャーバンパーセットを外装オプションとして新規設定（自動検知・簡易概要。詳細は公式発表をご確認ください）",
-    "specs": {
-      "情報源": "自動検知（詳細未確認）"
-    },
-    "source": "https://global.toyota/jp/newsroom/toyota/45007445.html",
-    "market": "国内",
-    "auto": true
-  },
-  {
-    "_uid": "https://www.subaru.co.jp/news/2026_11_19_115633",
-    "_source_maker": "subaru",
-    "maker": "subaru",
-    "name": "SUBARU　REX改良モデルを発表",
-    "cat": "未分類",
-    "date": "2026-11-19",
-    "type": "発表",
-    "summary": "SUBARU　REX改良モデルを発表（自動検知・簡易概要。詳細は公式発表をご確認ください）",
-    "specs": {
-      "情報源": "自動検知（詳細未確認）"
-    },
-    "source": "https://www.subaru.co.jp/news/2026_11_19_115633",
-    "market": "国内",
-    "auto": true
-  },
-  {
-    "_uid": "https://www.subaru.co.jp/news/2026_11_05_170900",
-    "_source_maker": "subaru",
-    "maker": "subaru",
-    "name": "SUBARU　サンバーバンの一部改良モデルを発表",
-    "cat": "未分類",
-    "date": "2026-11-05",
-    "type": "一部改良",
-    "summary": "SUBARU　サンバーバンの一部改良モデルを発表（自動検知・簡易概要。詳細は公式発表をご確認ください）",
-    "specs": {
-      "情報源": "自動検知（詳細未確認）"
-    },
-    "source": "https://www.subaru.co.jp/news/2026_11_05_170900",
-    "market": "国内",
-    "auto": true
-  },
-  {
-    "_uid": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261201_1.html",
+    "_uid": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261203_1.html",
     "_source_maker": "mitsubishi",
     "maker": "mitsubishi",
-    "name": "2026年12月01日三菱自動車、新型バッテリーEV『ASX VR-e』をオーストラリア、ニュージーランドで発売（別ウィンドウで開く）",
+    "name": "2026年12月03日三菱自動車、軽スーパーハイトワゴン『デリカミニ』『eKスペース』を一部改良（別ウィンドウで開く）",
     "cat": "未分類",
-    "date": "2026-12-01",
-    "type": "新型",
-    "summary": "2026年12月01日三菱自動車、新型バッテリーEV『ASX VR-e』をオーストラリア、ニュージーランドで発売（別ウィンドウで開く）（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "date": "2026-12-03",
+    "type": "一部改良",
+    "summary": "2026年12月03日三菱自動車、軽スーパーハイトワゴン『デリカミニ』『eKスペース』を一部改良（別ウィンドウで開く）（自動検知・簡易概要。詳細は公式発表をご確認ください）",
     "specs": {
       "情報源": "自動検知（詳細未確認）"
     },
-    "source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261201_1.html",
+    "source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261203_1.html",
     "market": "国内",
     "auto": true
   },
   {
-    "_uid": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261201_1.html",
+    "_uid": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261203_1.html",
     "_source_maker": "mitsubishi",
     "maker": "mitsubishi",
-    "name": "2026年12月01日三菱自動車、新型バッテリーEV『ASX VR-e』をオーストラリア、ニュージーランドで発売（別ウィンドウで開く）商品・技術情報",
+    "name": "2026年12月03日三菱自動車、軽スーパーハイトワゴン『デリカミニ』『eKスペース』を一部改良（別ウィンドウで開く）商品・技術情報",
     "cat": "未分類",
-    "date": "2026-12-01",
-    "type": "新型",
-    "summary": "2026年12月01日三菱自動車、新型バッテリーEV『ASX VR-e』をオーストラリア、ニュージーランドで発売（別ウィンドウで開く）商品・技術情報（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "date": "2026-12-03",
+    "type": "一部改良",
+    "summary": "2026年12月03日三菱自動車、軽スーパーハイトワゴン『デリカミニ』『eKスペース』を一部改良（別ウィンドウで開く）商品・技術情報（自動検知・簡易概要。詳細は公式発表をご確認ください）",
     "specs": {
       "情報源": "自動検知（詳細未確認）"
     },
-    "source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261201_1.html",
+    "source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261203_1.html",
     "market": "国内",
     "auto": true
   }
