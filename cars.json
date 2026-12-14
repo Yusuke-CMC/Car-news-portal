@@ -2226,5 +2226,35 @@
     "source": "https://global.honda/jp/news/2026/4261210.html?from=RSS",
     "market": "国内",
     "auto": true
+  },
+  {
+    "id": 155,
+    "maker": "toyota",
+    "name": "ランドクルーザー“250”シリーズのディーゼル車を一部改良",
+    "cat": "未分類",
+    "date": "2026-12-14",
+    "type": "一部改良",
+    "summary": "ランドクルーザー“250”シリーズのディーゼル車を一部改良（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://global.toyota/jp/newsroom/toyota/45055475.html",
+    "market": "国内",
+    "auto": true
+  },
+  {
+    "id": 156,
+    "maker": "nissan",
+    "name": "「スカイライン」を先行公開",
+    "cat": "未分類",
+    "date": "2026-12-14",
+    "type": "先行公開",
+    "summary": "「スカイライン」を先行公開（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://global.nissannews.com/ja-JP/releases/261214-01-j",
+    "market": "国内",
+    "auto": true
   }
 ]
