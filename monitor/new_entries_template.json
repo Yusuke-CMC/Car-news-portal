@@ -1,17 +1,97 @@
 [
   {
-    "_uid": "https://global.honda/jp/news/2026/4261217-vezel.html?from=RSS",
-    "_source_maker": "honda",
-    "maker": "honda",
-    "name": "「VEZEL」に新グレード「e:HEV TRAILSPORT」を設定するとともに、 「e:HEV RS」を一部改良し発売 ～高揚感ある走りを提供する「Honda S＋Shift」をSUVとして初搭載～",
+    "_uid": "https://global.toyota/jp/newsroom/corporate/45063431.html",
+    "_source_maker": "toyota",
+    "maker": "toyota",
+    "name": "選手と地球にやさしい箱根駅伝への取り組みを加速\n-監督が乗り、選手と伴走する運営管理車を全車レクサスの新型BEVに-",
     "cat": "未分類",
     "date": "2026-12-17",
-    "type": "一部改良",
-    "summary": "「VEZEL」に新グレード「e:HEV TRAILSPORT」を設定するとともに、 「e:HEV RS」を一部改良し発売 ～高揚感ある走りを提供する「Honda S＋Shift」をSUVとして初搭載～（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "type": "新型",
+    "summary": "選手と地球にやさしい箱根駅伝への取り組みを加速\n-監督が乗り、選手と伴走する運営管理車を全車レクサスの新型BEVに-（自動検知・簡易概要。詳細は公式発表をご確認ください）",
     "specs": {
       "情報源": "自動検知（詳細未確認）"
     },
-    "source": "https://global.honda/jp/news/2026/4261217-vezel.html?from=RSS",
+    "source": "https://global.toyota/jp/newsroom/corporate/45063431.html",
+    "market": "国内",
+    "auto": true
+  },
+  {
+    "_uid": "https://global.toyota/jp/newsroom/lexus/45009602.html",
+    "_source_maker": "toyota",
+    "maker": "lexus",
+    "name": "LEXUS、新型「TZ」を発売\n-「Driving Lounge」をコンセプトに、すべての乗員が笑顔になれるLEXUS初のBEV3列シートSUVモデル-",
+    "cat": "未分類",
+    "date": "2026-12-17",
+    "type": "新型",
+    "summary": "LEXUS、新型「TZ」を発売\n-「Driving Lounge」をコンセプトに、すべての乗員が笑顔になれるLEXUS初のBEV3列シートSUVモデル-（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://global.toyota/jp/newsroom/lexus/45009602.html",
+    "market": "国内",
+    "auto": true
+  },
+  {
+    "_uid": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_1.html",
+    "_source_maker": "mitsubishi",
+    "maker": "mitsubishi",
+    "name": "2026年12月17日三菱自動車、新型『パジェロ』を本日発売（別ウィンドウで開く）",
+    "cat": "未分類",
+    "date": "2026-12-17",
+    "type": "新型",
+    "summary": "2026年12月17日三菱自動車、新型『パジェロ』を本日発売（別ウィンドウで開く）（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_1.html",
+    "market": "国内",
+    "auto": true
+  },
+  {
+    "_uid": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_2.html",
+    "_source_maker": "mitsubishi",
+    "maker": "mitsubishi",
+    "name": "2026年12月17日三菱自動車、アフリカエコレース2027に新型『パジェロ』で出場（別ウィンドウで開く）",
+    "cat": "未分類",
+    "date": "2026-12-17",
+    "type": "新型",
+    "summary": "2026年12月17日三菱自動車、アフリカエコレース2027に新型『パジェロ』で出場（別ウィンドウで開く）（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_2.html",
+    "market": "国内",
+    "auto": true
+  },
+  {
+    "_uid": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_1.html",
+    "_source_maker": "mitsubishi",
+    "maker": "mitsubishi",
+    "name": "2026年12月17日三菱自動車、新型『パジェロ』を本日発売（別ウィンドウで開く）商品・技術情報",
+    "cat": "未分類",
+    "date": "2026-12-17",
+    "type": "新型",
+    "summary": "2026年12月17日三菱自動車、新型『パジェロ』を本日発売（別ウィンドウで開く）商品・技術情報（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_1.html",
+    "market": "国内",
+    "auto": true
+  },
+  {
+    "_uid": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_2.html",
+    "_source_maker": "mitsubishi",
+    "maker": "mitsubishi",
+    "name": "2026年12月17日三菱自動車、アフリカエコレース2027に新型『パジェロ』で出場（別ウィンドウで開く）モータースポーツ",
+    "cat": "未分類",
+    "date": "2026-12-17",
+    "type": "新型",
+    "summary": "2026年12月17日三菱自動車、アフリカエコレース2027に新型『パジェロ』で出場（別ウィンドウで開く）モータースポーツ（自動検知・簡易概要。詳細は公式発表をご確認ください）",
+    "specs": {
+      "情報源": "自動検知（詳細未確認）"
+    },
+    "source": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261217_2.html",
     "market": "国内",
     "auto": true
   }
